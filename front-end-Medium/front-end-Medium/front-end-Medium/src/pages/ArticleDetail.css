@@ -1,0 +1,57 @@
+.comment-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+    /* Ensure proper alignment of action buttons */
+    position: relative;
+}
+
+.comment-info {
+    flex: 01;
+}
+
+.comment-actions-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 255, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #00ff00;
+    border: 1px solid rgba(0, 255, 0, 0.3);
+    flex-shrink: 0;
+}
+
+.comment-author {
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.comment-date {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.comment-content {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.comment-actions {
+    display: flex;
+    gap: 16px;
+}

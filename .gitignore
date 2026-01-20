@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Build outputs
+dist/
+build/
+coverage/
+*.min.js
+*.min.css
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backend Python specific
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+.installed.cfg
+*.egg-info/
+.egg-info/
+.eggs/
+wheels/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Frontend React specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tgz
+.lock-wscript
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+public/vite.svg
+
+# Explicitly include source directories despite general ignores
+!backend/
+!front-end-Medium/
+
+# But ignore specific build artifacts within those directories
+backend/backend clone/node_modules/
+backend/backend clone/__pycache__/
+backend/backend clone/venv/
+backend/backend clone/ENV/
+backend/backend clone/env/
+backend/backend clone/.env
+
+front-end-Medium/front-end-Medium/node_modules/
+front-end-Medium/front-end-Medium/build/
+front-end-Medium/front-end-Medium/dist/
+front-end-Medium/front-end-Medium/.env
